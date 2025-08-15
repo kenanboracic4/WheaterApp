@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Lexend+Mega:wght@100..900&family=Modak&family=Oi&family=Orbitron:wght@400..900&family=Oswald:wght@200..700&family=Share+Tech+Mono&display=swap');
+
+body{
+    font-family: "Oswald", serif;
+    background-color: hsla(231, 64%, 14%, 0.828);
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+.weatherForm{
+    margin: 20px;
+
+}
+.cityInput{
+    padding: 10px;
+    font-size: 2rem;
+    font-weight: bold;
+    border: 2px solid rgba(0, 0, 0, 0.326);
+    border-radius: 10px;
+    margin: 10px;
+    width: 300px;
+}
+button[type="submit"]{
+    padding:10px 20px;
+    font-weight: bold;
+    font-size: 2rem;
+    background-color: hsla(235, 81%, 54%, 0.563);
+    border: none;
+    color: #ffffff;;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+button[type="submit"]:hover{
+    background-color: hsl(122, 39%, 40%);
+}
+
+.card{
+    background: linear-gradient(180deg,rgba(0, 0, 255, 0.393),rgba(255, 166, 0, 0.373));
+    padding: 50px;
+    box-shadow: 3px 4px 6px rgba(0, 0, 0, 0.549);
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 30%;
+    border-radius: 20px;
+
+
+}
+h1{
+    font-size: 3.5rem;
+    margin-top:0 ;
+    margin-bottom: 25px;
+}
+p{
+    font-size: 1.5rem;
+    margin: 5px 0;
+    
+}
+.cityDisplay,.tempDisplay{
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: rgba(0, 0, 0, 0.664);
+    margin-bottom: 25px;
+}
+.humidtiyDisplay{
+    font-weight: bold;
+    margin-bottom: 25px;
+
+}
+.descDisplay{
+    font-style: italic;
+    font-weight: bold;
+    font-size: 2rem;
+}
+.weatherEmoji{
+    margin: 0;
+    font-size: 7.5rem;
+    color: yellow;
+}
+.errorDisplay{
+    font-size: 2.5rem;
+    font-weight: bold;
+    color:rgba(0, 0, 0, 0.363);
+}
+
+.day {
+   background-image: url("img/dan.jpg");
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+
+}
+
+.night {
+    background-image: url("img/noc.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+.day .cityDisplay, .day .tempDisplay, .day .humidtiyDisplay, .day .descDisplay, .day .weatherEmoji {
+    color: black;
+}
+
+.night .cityDisplay, .night .tempDisplay, .night .humidtiyDisplay, .night .descDisplay, .night .weatherEmoji {
+    color: white;
+}
+
+@media (max-width: 768px){
+    button[type="submit"]{
+        font-size: 1rem;
+        padding: 10px 10px;
+    }
+    .cityInput{
+        font-size: 1rem;
+        width: 150px;
+    }
+    
+    .cityDisplay, .day .tempDisplay, .day .humidtiyDisplay, .day .descDisplay, .day .weatherEmoji{
+        font-size: 3.5rem;
+    }
+}
